@@ -1,0 +1,19 @@
+{
+  "note": "Dán thêm xe cỡ nhỏ cắt từ simulator vào ảnh thật để model học nhận xe nhỏ ở xa, vì thu3 vẫn bỏ sót nhiều xe nhỏ và car chưa tăng.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "paste_car": 3,
+    "apply_to": "real"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

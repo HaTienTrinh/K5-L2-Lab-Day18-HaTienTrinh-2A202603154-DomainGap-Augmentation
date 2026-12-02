@@ -1,0 +1,15 @@
+{
+  "note": "Thêm lật ngang và đổi độ sáng khi train để model thấy xe, người ở nhiều tư thế và ánh sáng hơn, hy vọng AP50 thật tăng so với thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
